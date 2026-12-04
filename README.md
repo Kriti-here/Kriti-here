@@ -1,70 +1,91 @@
 
 <div align="center">
+  <img src="./profile-banner.png" width="100%" alt="Kriti - Developer Profile Banner" />
+</div>
 
-# Hey, I'm Kriti 👋
+<div align="center">
 
-### B.Tech CSE (AI & ML) Student | Aspiring Software Developer
+### CODE · CREATIVITY · INTELLIGENT SYSTEMS
 
-Building web experiences, exploring AI, and learning by creating.
+B.Tech CSE (AI & ML) | Aspiring Software Developer
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kriti-0853452b7/)
-[![GitHub](https://img.shields.io/badge/GitHub-Kriti--here-181717?style=for-the-badge&logo=github)](https://github.com/Kriti-here)
+[LinkedIn](https://www.linkedin.com/in/kriti-0853452b7/) · [GitHub](https://github.com/Kriti-here)
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## 01 / ABOUT
 
-- 🎓 B.Tech student specializing in **Computer Science & AI/ML**.
-- 💻 Interested in frontend development and full-stack applications.
-- 🤖 Exploring practical applications of AI and AI-assisted development.
-- 🌱 Continuously learning through hands-on projects and experimentation.
+I'm a B.Tech CSE (AI & ML) student interested in building useful web applications and exploring practical applications of AI.
 
-## 🛠️ Technologies & Tools
+- Interested in frontend and full-stack development.
+- Enjoy turning ideas into working applications.
+- Exploring AI-powered products and modern development tools.
+- Continuously improving through building and experimentation.
+
+## 02 / TECH STACK
 
 **Languages**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python)
+![HTML5](https://img.shields.io/badge/HTML5-111827?style=for-the-badge&logo=html5)
+![CSS3](https://img.shields.io/badge/CSS3-111827?style=for-the-badge&logo=css3)
 
 **Frameworks & Backend**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-111827?style=for-the-badge&logo=react)
+![FastAPI](https://img.shields.io/badge/FastAPI-111827?style=for-the-badge&logo=fastapi)
 
 **Database & Tools**
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=for-the-badge&logo=postgresql)
+![Git](https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github)
 
-## 🚀 Featured Projects
+## 03 / SELECTED PROJECTS
 
-### [EDFlow](https://github.com/Kriti-here/EDFlow_final)
-A full-stack export payment reconciliation and compliance-support application.
+<table>
+<tr>
+<td width="50%">
+<h3>EDFlow</h3>
+<b>Full-stack · FinTech</b>
+<p>Export payment reconciliation and compliance-support application.</p>
+<a href="https://github.com/Kriti-here/EDFlow_final">Explore repository →</a>
+</td>
+<td width="50%">
+<h3>ArtistVerse</h3>
+<b>Vanilla JavaScript · Frontend</b>
+<p>An artist discovery experience built using HTML, CSS and JavaScript.</p>
+<a href="https://github.com/Kriti-here/ArtistVerse">Explore repository →</a>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<h3>Snap2Sheet</h3>
+<b>AI-assisted · Productivity</b>
+<p>Explores converting images and screenshots into editable spreadsheet data.</p>
+<a href="https://github.com/Kriti-here/Snap2Sheet">Explore repository →</a>
+</td>
+<td width="50%">
+<h3>Open_Env</h3>
+<b>AI-assisted · Data Center Simulation</b>
+<p>Explores AI-driven data center management and optimization.</p>
+<a href="https://github.com/Kriti-here/Open_Env">Explore repository →</a>
+</td>
+</tr>
+</table>
 
-### [ArtistVerse](https://github.com/Kriti-here/ArtistVerse)
-A vanilla JavaScript project for discovering artists across music categories.
+## 04 / CONNECT
 
-### [Snap2Sheet](https://github.com/Kriti-here/Snap2Sheet)
-An AI-powered tool designed to convert images and screenshots into editable spreadsheet data.
-
-### [Open_Env](https://github.com/Kriti-here/Open_Env)
-An AI-focused digital twin project exploring data center management and optimization.
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in learning, collaborating, and building useful things.
+Interested in technology, collaboration and building meaningful things.
 
 [LinkedIn](https://www.linkedin.com/in/kriti-0853452b7/) · [GitHub](https://github.com/Kriti-here)
 
 <div align="center">
+
+**DREAM · DEVELOP · DEPLOY**
 
 *Always learning. Always building.*
 
