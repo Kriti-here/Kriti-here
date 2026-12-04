@@ -1,6 +1,6 @@
 
 <div align="center">
-  <img src="./profile-banner.png" width="100%" alt="Kriti - Developer Profile Banner" />
+  <img src="./kriti-github-banner.png" width="100%" alt="Kriti - Developer Profile Banner" />
 </div>
 
 <div align="center">
