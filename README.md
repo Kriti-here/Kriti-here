@@ -91,3 +91,11 @@ Interested in technology, collaboration and building meaningful things.
 
 </div>
 
+
+<h2 align="center">🐍 Watch my contributions get eaten!</h2>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kriti-here/Kriti-here/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Kriti-here/Kriti-here/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/Kriti-here/Kriti-here/output/github-contribution-grid-snake.svg" />
+</picture>
