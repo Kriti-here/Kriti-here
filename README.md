@@ -10,33 +10,44 @@
 
 </div>
 
-## 👩‍💻 About Me
+## About Me
 
 I'm a B.Tech CSE (AI & ML) student from Jharkhand who likes turning ideas into working applications.
 
-- 🔭 Interested in **frontend and full-stack development**
-- 🤖 Exploring **AI-powered products** and modern development tools
-- 🌱 Improving through building and experimenting
-- 🤝 Open to collaborating on meaningful projects
+- Interested in **frontend and full-stack development**
+- Exploring **AI-powered products** and modern development tools
+- Improving through building and experimenting
+- Open to collaborating on meaningful projects
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=js,py,html,css,react,fastapi,postgres,git,github&theme=dark" alt="JavaScript, Python, HTML, CSS, React, FastAPI, PostgreSQL, Git, GitHub" />
 </div>
 
-## 🚀 Featured Projects
+## Python & Machine Learning
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=2F9BFF" alt="Python" />
+  <img src="https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy&logoColor=2F9BFF" alt="NumPy" />
+  <img src="https://img.shields.io/badge/pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=2F9BFF" alt="pandas" />
+  <img src="https://img.shields.io/badge/scikit--learn-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=2F9BFF" alt="scikit-learn" />
+</div>
+
+<p align="center">Currently learning and practising machine learning with Python.</p>
+
+## Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>💸 EDFlow</h3>
+      <h3>EDFlow</h3>
       <p><code>Full-stack</code> <code>FinTech</code></p>
       <p>Export payment reconciliation and compliance support.</p>
       <a href="https://github.com/Kriti-here/EDFlow_final">View code →</a>
     </td>
     <td width="50%" valign="top">
-      <h3>📊 Snap2Sheet</h3>
+      <h3>Snap2Sheet</h3>
       <p><code>TypeScript</code> <code>Gemini AI</code></p>
       <p>Turns images and screenshots into editable spreadsheets.</p>
       <a href="https://github.com/Kriti-here/Snap2Sheet">View code →</a>
@@ -44,13 +55,13 @@ I'm a B.Tech CSE (AI & ML) student from Jharkhand who likes turning ideas into w
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏢 Open_Env</h3>
+      <h3>Open_Env</h3>
       <p><code>TypeScript</code> <code>Gemini AI</code></p>
       <p>AI digital twin for data center management and cooling optimisation.</p>
       <a href="https://github.com/Kriti-here/Open_Env">View code →</a>
     </td>
     <td width="50%" valign="top">
-      <h3>🎨 ArtistVerse</h3>
+      <h3>ArtistVerse</h3>
       <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code></p>
       <p>An artist discovery experience.</p>
       <a href="https://github.com/Kriti-here/ArtistVerse">View code →</a>
@@ -58,7 +69,9 @@ I'm a B.Tech CSE (AI & ML) student from Jharkhand who likes turning ideas into w
   </tr>
 </table>
 
-## 📈 GitHub Activity
+**Also in Python:** [MediSmart](https://github.com/Kriti-here/MediSmart), a web tool for comparing medication costs.
+
+## GitHub Activity
 
 <div align="center">
 
